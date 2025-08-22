@@ -1,0 +1,14 @@
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/bin/Debug/net8.0/console_algoryhm
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/bin/Debug/net8.0/console_algoryhm.deps.json
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/bin/Debug/net8.0/console_algoryhm.runtimeconfig.json
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/bin/Debug/net8.0/console_algoryhm.dll
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/bin/Debug/net8.0/console_algoryhm.pdb
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/obj/Debug/net8.0/console_algoryhm.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/obj/Debug/net8.0/console_algoryhm.AssemblyInfoInputs.cache
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/obj/Debug/net8.0/console_algoryhm.AssemblyInfo.cs
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/obj/Debug/net8.0/console_algoryhm.csproj.CoreCompileInputs.cache
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/obj/Debug/net8.0/console_algoryhm.dll
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/obj/Debug/net8.0/refint/console_algoryhm.dll
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/obj/Debug/net8.0/console_algoryhm.pdb
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/obj/Debug/net8.0/console_algoryhm.genruntimeconfig.cache
+/Users/sangnguyenthac/Documents/programming/code/codeDotNet/console_algoryhm/obj/Debug/net8.0/ref/console_algoryhm.dll
